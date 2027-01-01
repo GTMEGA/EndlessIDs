@@ -379,7 +379,8 @@ public enum Mixin implements IMixins {
                 require(Ruins),
                 common("biome.ruins.FileHandlerMixin",
                        "biome.ruins.LoaderThreadMixin",
-                       "biome.ruins.RuinGeneratorMixin")),
+                       "biome.ruins.RuinGeneratorMixin",
+                       "biome.ruins.RuinStatsMixin")),
 
     Biome_Tardis(Phase.LATE,
                  Ext.Biome,
